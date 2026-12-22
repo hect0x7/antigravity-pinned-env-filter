@@ -1,0 +1,7 @@
+{
+  "name": "antigravity-pinned-env-filter",
+  "displayName": "Pinned Environment Filter",
+  "version": "1.0.0",
+  "author": "hect0x7",
+  "description": "Applies the Antigravity sidebar Environment filter (This computer / Remote / specific machine) to the Pinned conversations section."
+}

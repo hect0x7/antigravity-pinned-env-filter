@@ -1,0 +1,20 @@
+{
+  "name": "antigravity-pinned-env-filter",
+  "version": "1.0.0",
+  "description": "Standalone Google Antigravity plugin that applies the sidebar Environment filter to the Pinned conversations section.",
+  "type": "module",
+  "license": "MIT",
+  "author": "hect0x7",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hect0x7/antigravity-pinned-env-filter.git"
+  },
+  "scripts": {
+    "install-plugin": "node scripts/install.mjs",
+    "uninstall-plugin": "node scripts/uninstall.mjs",
+    "sync-once": "node sidecars/pinned-env-filter/main.mjs --once"
+  }
+}
